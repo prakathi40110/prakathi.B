@@ -1,0 +1,18 @@
+class Vehicle {
+    Vehicle(String brand) {
+        System.out.println("Vehicle: " + brand);
+    }
+}
+
+class Car extends Vehicle {
+    Car(String brand, int year) {
+        super(brand); // calls parent constructor
+        System.out.println("Car: " + brand + " " + year);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Car c = new Car("Toyota", 2023);
+    }
+}
